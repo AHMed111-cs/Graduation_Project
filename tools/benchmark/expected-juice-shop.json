@@ -1,0 +1,16 @@
+{
+  "target": "OWASP Juice Shop (lab, 10.10.0.5:3000)",
+  "note": "Ground-truth signals these tools are expected to surface against a default Juice Shop + the lab vsftpd/Samba. Each signal is matched against the parsed results (kind/value/title/host/port, case-insensitive). 'any' = at least one result must match; coverage = matched signals / total.",
+  "signals": [
+    { "id": "web-port-open", "label": "Web port 3000 open on Juice Shop", "match": { "kind": "port", "port": 3000 } },
+    { "id": "web-live", "label": "Live web endpoint detected (httpx)", "match": { "kind": "url", "tool": "httpx" } },
+    { "id": "tech-express", "label": "Express/Node technology fingerprinted", "match": { "kind": "technology", "valueRegex": "express|node" } },
+    { "id": "tech-angular", "label": "Angular SPA fingerprinted", "match": { "kind": "technology", "valueRegex": "angular" } },
+    { "id": "dir-ftp", "label": "Exposed /ftp directory", "match": { "valueRegex": "/ftp\\b" } },
+    { "id": "dir-admin", "label": "Admin area reachable", "match": { "valueRegex": "/administration|/admin\\b" } },
+    { "id": "xss-dom", "label": "DOM/reflected XSS found (xss-probe or dalfox)", "match": { "kind": "vulnerability", "toolRegex": "xss-probe|dalfox" } },
+    { "id": "missing-headers", "label": "Missing security headers (nuclei/nikto/zap)", "match": { "kind": "vulnerability", "valueRegex": "header|x-frame|content-type-options|csp|x-content" } },
+    { "id": "ftp-anon", "label": "Anonymous FTP on vsftpd (10.10.0.6)", "match": { "kind": "vulnerability", "valueRegex": "ftp-anonymous" } },
+    { "id": "smb-share", "label": "Readable Samba share (10.10.0.7)", "match": { "kind": "share" } }
+  ]
+}

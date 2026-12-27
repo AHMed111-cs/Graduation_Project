@@ -1,0 +1,1 @@
+[{"type":"V","inject_type":"inHTML-URL","poc":"http://10.10.0.5:3000/search?q=<svg/onload=alert(1)>","method":"GET","param":"q","severity":"High","cwe":"CWE-79","message_str":"triggered XSS"},{"type":"G","poc":"info","param":"","severity":"Low"}]

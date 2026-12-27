@@ -1,0 +1,4 @@
+SMB         10.10.0.7       445    SAMBA            [*] Windows 6.1 (name:SAMBA) (domain:WORKGROUP) (signing:False) (SMBv1:True)
+SMB         10.10.0.7       445    SAMBA            [+] WORKGROUP\lab:lab (Pwn3d!)
+SMB         10.10.0.7       445    SAMBA            public          READ,WRITE
+SMB         10.10.0.7       445    SAMBA            private         NO ACCESS

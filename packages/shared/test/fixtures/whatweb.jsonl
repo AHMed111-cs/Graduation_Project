@@ -1,0 +1,1 @@
+{"target":"http://10.10.0.5:3000","http_status":200,"plugins":{"Express":{},"X-Powered-By":{"string":["Express"]},"HTML5":{},"Angular":{"version":["1.8.2"]},"Title":{"string":["OWASP Juice Shop"]},"HTTPServer":{"string":["nginx/1.24.0"]}}}

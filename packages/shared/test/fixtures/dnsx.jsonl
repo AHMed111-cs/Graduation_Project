@@ -1,0 +1,2 @@
+{"host":"juice.lab.local","a":["10.10.0.5"],"status_code":"NOERROR"}
+{"host":"ftp.lab.local","a":["10.10.0.6"],"cname":["ftp-host.lab.local"],"status_code":"NOERROR"}

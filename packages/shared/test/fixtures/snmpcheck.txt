@@ -1,0 +1,3 @@
+Scanning 1 hosts, 3 communities
+10.10.0.7 [public] Linux samba 5.15.0 #1 SMP x86_64
+10.10.0.7 [private] Linux samba 5.15.0 #1 SMP x86_64

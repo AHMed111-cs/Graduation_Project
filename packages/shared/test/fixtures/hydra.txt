@@ -1,0 +1,5 @@
+Hydra v9.5 starting
+[DATA] attacking ftp://10.10.0.6:21/
+[21][ftp] host: 10.10.0.6   login: lab   password: lab
+[21][ftp] host: 10.10.0.6   login: admin   password: admin
+1 of 1 target successfully completed, 2 valid passwords found

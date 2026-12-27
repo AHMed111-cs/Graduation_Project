@@ -1,0 +1,1 @@
+{"banner":{"raw":"SSH-2.0-OpenSSH_7.4"},"cves":[{"name":"CVE-2018-15473","description":"User enumeration","cvssv2":5.3}],"enc":[],"kex":[],"mac":[],"recommendations":{"critical":{"del":{"kex":["diffie-hellman-group1-sha1"]}},"warning":{"del":{"mac":["hmac-sha1"]}}}}
